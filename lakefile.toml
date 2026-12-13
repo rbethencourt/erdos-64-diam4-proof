@@ -1,0 +1,15 @@
+name = "Erdos64Diam4"
+version = "0.1.0"
+defaultTargets = ["Erdos64Diam4", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "Erdos64Diam4"
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
